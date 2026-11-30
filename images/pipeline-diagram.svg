@@ -1,41 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="450" viewBox="0 0 420 450" role="img" aria-label="Four technical stages before ranking: discovery, crawling, rendering, and indexing">
   <rect width="420" height="450" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
-  <text x="210" y="30" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2c3e50" text-anchor="middle">Four Technical Pipeline Stages</text>
+  <text x="210" y="30" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2c3e50" text-anchor="middle">Four Technical Pipeline Stages</text>
 
-  
   <rect x="35" y="48" width="350" height="68" rx="6" fill="#ffffff" stroke="#2c3e50" stroke-width="2" />
   <rect x="35" y="48" width="120" height="68" rx="4" fill="#2c3e50" />
-  <text x="95" y="87" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">1. Discovery</text>
-  <text x="270" y="77" font-family="Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle">XML Sitemaps &amp; Links</text>
-  <text x="270" y="98" font-family="Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle">Supported Indexing APIs</text>
+  <text x="95" y="87" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">1. Discovery</text>
+  <text x="270" y="77" font-family="sans-serif" font-size="13" fill="#222222" text-anchor="middle">XML Sitemaps &amp; Links</text>
+  <text x="270" y="98" font-family="sans-serif" font-size="13" fill="#222222" text-anchor="middle">Supported Indexing APIs</text>
 
   <line x1="210" y1="116" x2="210" y2="136" stroke="#b85600" stroke-width="3" />
   <polygon points="203,134 210,144 217,134" fill="#b85600" />
 
-  
   <rect x="35" y="146" width="350" height="68" rx="6" fill="#ffffff" stroke="#2c3e50" stroke-width="2" />
   <rect x="35" y="146" width="120" height="68" rx="4" fill="#2c3e50" />
-  <text x="95" y="185" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">2. Crawling</text>
-  <text x="270" y="175" font-family="Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle">Checks robots.txt Rules</text>
-  <text x="270" y="196" font-family="Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle">HTTP Status (200 / 301 / 404)</text>
+  <text x="95" y="185" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">2. Crawling</text>
+  <text x="270" y="175" font-family="sans-serif" font-size="13" fill="#222222" text-anchor="middle">Checks robots.txt Rules</text>
+  <text x="270" y="196" font-family="sans-serif" font-size="13" fill="#222222" text-anchor="middle">HTTP Status (200 / 301 / 404)</text>
 
   <line x1="210" y1="214" x2="210" y2="234" stroke="#b85600" stroke-width="3" />
   <polygon points="203,232 210,242 217,232" fill="#b85600" />
 
-  
   <rect x="35" y="244" width="350" height="68" rx="6" fill="#ffffff" stroke="#2c3e50" stroke-width="2" />
   <rect x="35" y="244" width="120" height="68" rx="4" fill="#2c3e50" />
-  <text x="95" y="283" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">3. Rendering</text>
-  <text x="270" y="273" font-family="Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle">Parses Raw HTML &amp; Runs JS</text>
-  <text x="270" y="294" font-family="Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle">Builds Final DOM Tree</text>
+  <text x="95" y="283" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">3. Rendering</text>
+  <text x="270" y="273" font-family="sans-serif" font-size="13" fill="#222222" text-anchor="middle">Parses Raw HTML &amp; Runs JS</text>
+  <text x="270" y="294" font-family="sans-serif" font-size="13" fill="#222222" text-anchor="middle">Builds Final DOM Tree</text>
 
   <line x1="210" y1="312" x2="210" y2="332" stroke="#b85600" stroke-width="3" />
   <polygon points="203,330 210,340 217,330" fill="#b85600" />
 
-  
   <rect x="35" y="342" width="350" height="68" rx="6" fill="#ffffff" stroke="#b85600" stroke-width="2" />
   <rect x="35" y="342" width="120" height="68" rx="4" fill="#b85600" />
-  <text x="95" y="381" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">4. Indexing</text>
-  <text x="270" y="371" font-family="Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle">Canonical Deduplication</text>
-  <text x="270" y="392" font-family="Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle">Stores Tokens in Index</text>
+  <text x="95" y="381" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">4. Indexing</text>
+  <text x="270" y="371" font-family="sans-serif" font-size="13" fill="#222222" text-anchor="middle">Canonical Deduplication</text>
+  <text x="270" y="392" font-family="sans-serif" font-size="13" fill="#222222" text-anchor="middle">Stores Tokens in Index</text>
+
+  <text x="210" y="434" font-family="sans-serif" font-size="12" fill="#475569" text-anchor="middle">Based on Google Search Central documentation (Calvin Abraham)</text>
 </svg>
