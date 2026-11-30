@@ -27,13 +27,13 @@
         <h1 id="main-heading">Search Engine Optimization Architecture</h1>
         
         <h2>Project Overview</h2>
-        <p>This project focuses on search engine optimization (SEO). Most people treat SEO like a pure marketing checklist, but under the hood, search engines are distributed data systems built on web crawlers, document parsers, inverted indexes, and machine learning ranking models (Brin &amp; Page, 1998).</p>
+        <p>This project focuses on search engine optimization (SEO). Most people treat SEO like a pure marketing checklist, but under the hood, search engines are distributed data systems built on automated web crawlers, link-graph scoring, and inverted indexes (Brin &amp; Page, 1998), combined with modern rendering and ranking pipelines (Google Search Central, 2026a).</p>
         
-        <p>My research looks at SEO architecture from an IT and data analytics perspective. The goal is to break down how search engines discover, crawl, render, and index webpages across the web using real examples from website and inventory systems.</p>
+        <p>My research looks at SEO architecture from an IT and data analytics perspective. The goal is to break down how search engines discover, crawl, render, and index webpages across the web using practical examples from website and inventory systems.</p>
         
         <!-- local diagram with explicit width and height to prevent layout shift -->
         <figure class="figure-box">
-            <img src="images/seo-overview.svg" width="760" height="220" alt="Diagram showing data flow from web server through crawler and search index to SERP" class="content-img">
+            <img src="images/seo-overview.svg" width="420" height="430" alt="Diagram showing data flow from web server through crawler and search index to SERP" class="content-img diagram-narrow">
             <figcaption>Figure 1: High-level data pipeline from web server delivery to search results.</figcaption>
         </figure>
 
@@ -47,7 +47,7 @@
             <dd>An automated bot that follows links across the web to discover pages, read server status codes, and grab content to send back to the search database.</dd>
 
             <dt><strong>Search Index:</strong></dt>
-            <dd>The backend database where search engines organize, parse, and store text, code, and media from crawled pages so results can be pulled up quickly during a query (Google Search Central, 2026).</dd>
+            <dd>The backend database where search engines organize, parse, and store text, code, and media from crawled pages so results can be pulled up quickly during a query (Google Search Central, 2026a).</dd>
 
             <dt><strong>SERP (Search Engine Results Page):</strong></dt>
             <dd>The actual page shown to a user after typing a search query, containing organic links, featured snippets, images, or local map packs.</dd>
