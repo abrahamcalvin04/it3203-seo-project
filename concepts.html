@@ -3,63 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Key Concepts</title>
+    <meta name="description" content="Key SEO architecture concepts including crawl budget, two-wave rendering, Core Web Vitals, canonicalization, semantic search, and PageRank.">
+    <link rel="canonical" href="https://abrahamcalvin04.github.io/it3203-seo-project/concepts.html">
+    <title>Key Concepts | SEO Architecture Research</title>
+    <!-- linking the shared external stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- main site navigation with active class on current page -->
     <nav class="top-nav">
         <a href="index.html">Home</a>
         <a href="topic1.html">Technical SEO</a>
         <a href="topic2.html">Semantic SEO</a>
-        <a href="concepts.html">Key Concepts</a>
+        <a href="concepts.html" class="active">Key Concepts</a>
         <a href="quiz.html">Assessment Quiz</a>
         <a href="references.html">References</a>
         <a href="about.html">About</a>
     </nav>
 
+    <!-- main centered content container -->
     <main class="page-container">
         <h1>Key Concepts</h1>
-        <p>Below are the core architectural and algorithmic concepts that govern how search engines crawl, evaluate, and rank webpages.</p>
+        <p>These core concepts summarize how search crawlers manage resources, render modern code, and score webpages.</p>
         
+        <!-- responsive css grid (2 columns on desktop/tablet, 1 column on phones) -->
         <div class="grid-container">
             <div class="concept-box">
                 <h3>Crawl Budget</h3>
-                <p>Crawl budget is the finite number of URLs a search engine bot crawls on a domain within a specific timeframe. Modern search engines process pages in two waves: first parsing raw HTML text and links, and second queuing the page to execute client-side JavaScript and construct the final Document Object Model (DOM).</p>
+                <p>Crawl budget is the finite number of URLs a search engine bot will fetch on a domain within a given timeframe. If a site generates thousands of duplicate filter or session URLs, crawlers waste budget on low-value pages instead of indexing core content (Google Search Central, 2026).</p>
+            </div>
+
+            <div class="concept-box">
+                <h3>Two-Wave Rendering</h3>
+                <p>Modern search engines process JavaScript-heavy pages in two stages. In the first wave, the crawler parses raw HTML text and links immediately. In the second wave, the page is queued in a headless browser to execute client-side JavaScript and build the final Document Object Model (DOM).</p>
             </div>
 
             <div class="concept-box">
                 <h3>Core Web Vitals</h3>
-                <p>Core Web Vitals is a standardized set of user experience metrics used in search ranking. Largest Contentful Paint (LCP) measures loading speed by timing how long the largest visible element takes to render. Interaction to Next Paint (INP) assesses responsiveness by measuring input latency during a session, and Cumulative Layout Shift (CLS) quantifies visual stability by calculating unexpected DOM movements.</p>
+                <p>Core Web Vitals is a standardized set of three user experience metrics used in search ranking (Web.dev, 2025). Largest Contentful Paint (LCP) measures loading speed by timing how long the largest visible element takes to render. Interaction to Next Paint (INP) assesses responsiveness by measuring input latency during a session, and Cumulative Layout Shift (CLS) quantifies stability by calculating unexpected DOM movements.</p>
             </div>
 
             <div class="concept-box">
                 <h3>Canonicalization</h3>
-                <p>Content management systems and e-commerce platforms frequently generate multiple URLs that display identical or near-identical content due to tracking or sorting parameters. Canonicalization uses the <code>rel="canonical"</code> tag in the HTML <code>&lt;head&gt;</code> to declare which URL is the authoritative master version.</p>
+                <p>Content management systems and e-commerce platforms often generate multiple URLs that display identical or near-identical content due to sorting or tracking parameters. Canonicalization uses the <code>rel="canonical"</code> tag in the HTML <code>&lt;head&gt;</code> to declare which URL is the master version.</p>
             </div>
 
             <div class="concept-box">
                 <h3>Semantic Search</h3>
-                <p>Rather than relying solely on exact keyword string matching, modern search engines transform queries and documents into high-dimensional vectors using natural language processing models. This enables algorithms to calculate semantic similarity between user intent and document meaning.</p>
+                <p>Rather than relying only on exact keyword string matching, modern search engines transform queries and documents into high-dimensional vectors using natural language processing models. This lets algorithms calculate similarity between user intent and a document's actual meaning.</p>
             </div>
 
             <div class="concept-box">
                 <h3>Structured Data</h3>
-                <p>Structured data is standardized, machine-readable metadata embedded into a webpage's HTML, most commonly formatted in JSON-LD. Developers define page entities, attributes, and relationships, feeding search engine knowledge graphs and unlocking enhanced visual SERP features.</p>
+                <p>Structured data is standardized, machine-readable metadata embedded into a webpage's HTML, usually formatted in JSON-LD (Schema.org, 2026). Developers define page entities, attributes, and relationships, feeding search engine knowledge graphs and unlocking enhanced visual SERP features.</p>
             </div>
 
             <div class="concept-box">
-                <h3>Human Evaluators (E-E-A-T)</h3>
-                <p>Human quality raters assess whether web content demonstrates Experience, Expertise, Authoritativeness, and Trustworthiness (E-E-A-T). While raters do not directly alter individual rankings, their evaluations calibrate machine-learning ranking systems, especially for sensitive sectors such as finance and healthcare.</p>
+                <h3>Human Evaluators</h3>
+                <p>Human quality raters assess whether web content demonstrates Experience, Expertise, Authoritativeness, and Trustworthiness (E-E-A-T). While raters do not directly move individual sites up or down, their evaluations calibrate machine-learning ranking systems for sensitive areas like finance and healthcare.</p>
             </div>
 
             <div class="concept-box">
                 <h3>PageRank</h3>
-                <p>PageRank models the web as a directed mathematical graph, viewing webpages as nodes and hyperlinks as edges. Internal linking dictates how crawlers and link authority flow from main landing pages to deeper subpages, keeping content grouped into topic clusters, minimizing click depth, and eliminating unreachable orphan pages.</p>
+                <p>PageRank models the web as a directed mathematical graph, viewing webpages as nodes and hyperlinks as edges (Brin &amp; Page, 1998). Internal linking dictates how crawlers and link authority flow from main landing pages to subpages, keeping content grouped into topic clusters, minimizing click depth, and eliminating unreachable orphan pages.</p>
             </div>
         </div>
     </main>
 
+    <!-- class project footer -->
     <footer>
         <p>This is a class project. Visit the <a href="https://ksuweb.github.io/IT3203/" target="_blank" rel="noopener noreferrer">IT 3203 class website</a>.</p>
     </footer>
