@@ -28,18 +28,18 @@
         <p>Technical SEO focuses on server configuration, front-end code delivery, and site architecture so search engine crawlers can efficiently parse, render, and index web assets without hitting dead ends or duplicate traps.</p>
 
         <h2>Search Engine Pipeline</h2>
-        <p>Before a webpage can ever rank for a search query, it has to pass through four technical stages: discovery, crawling, rendering, and indexing (Google Search Central, 2026).</p>
+        <p>Before a webpage can ever rank for a search query, it passes through four technical stages: discovery, crawling, rendering, and indexing (Google Search Central, 2026a).</p>
 
         <!-- local pipeline diagram with explicit width and height -->
         <figure class="figure-box">
-            <img src="images/pipeline-diagram.svg" width="760" height="250" alt="Diagram showing the four technical stages: discovery, crawling, rendering, and indexing" class="content-img">
+            <img src="images/pipeline-diagram.svg" width="420" height="450" alt="Diagram showing the four technical stages: discovery, crawling, rendering, and indexing" class="content-img diagram-narrow">
             <figcaption>Figure 2: Four-stage technical pipeline before a page enters ranking algorithms.</figcaption>
         </figure>
 
-        <!-- ordered steps of the indexing pipeline -->
+        <!-- list of the four indexing pipeline stages -->
         <ul>
-            <li><strong>Discovery:</strong> Crawlers find new or updated URLs through XML sitemaps, internal and external hyperlinks, and indexing API submissions.</li>
-            <li><strong>Crawling:</strong> Crawlers read the domain's <code>robots.txt</code> file to check which paths are allowed or disallowed, then fetch the page over HTTP/HTTPS. After crawling, site owners can also review server access logs to monitor bot behavior and catch broken status codes.</li>
+            <li><strong>Discovery:</strong> Crawlers find new or updated URLs through XML sitemaps, internal and external hyperlinks, and indexing API submissions (supported for specific time-sensitive content like job postings and livestreams).</li>
+            <li><strong>Crawling:</strong> Crawlers read the domain's <code>robots.txt</code> file to check which paths are allowed or disallowed, then fetch the page over HTTP/HTTPS. After crawling, site owners can review server access logs to monitor bot behavior and catch broken status codes.</li>
             <li><strong>Rendering:</strong> Single-page applications built with frameworks like Vue, Angular, or React often rely on client-side rendering, sending a bare HTML shell that requires a headless browser to run JavaScript bundles. With server-side rendering (SSR), complete HTML content is delivered on the initial HTTP response.</li>
             <li><strong>Indexing:</strong> The search engine parses text, headings, and canonical tags, strips out duplicate URLs, and stores the page tokens inside its searchable index database.</li>
         </ul>
@@ -84,7 +84,7 @@
         <p>Search engines measure real-world page experience through Core Web Vitals, which consist of three specific metrics: Largest Contentful Paint (LCP), Interaction to Next Paint (INP), and Cumulative Layout Shift (CLS) (Web.dev, 2025). Separately, reducing Time to First Byte (TTFB) through content delivery networks (CDNs) and server-side caching speeds up initial server responses so LCP assets load faster. CLS is fixed by declaring explicit <code>width</code> and <code>height</code> attributes on images and banners so the layout does not jump while loading. INP is improved by splitting heavy JavaScript tasks, offloading complex calculations, and deferring non-essential tracking scripts so the main thread stays responsive.</p>
 
         <h2>Real-World Automotive Example</h2>
-        <p>A practical example of technical SEO comes from managing used car dealership inventory feeds. Inventory turns over daily, and every vehicle has its own Vehicle Detail Page (VDP). When a car sells and its VDP is deleted without a plan, leaving a 404 error wastes link equity and sends shoppers to a dead page. Setting up an automated 301 redirect to the matching make/model inventory page keeps buyers browsing and preserves page authority. On top of that, dealership search pages often allow buyers to filter by color, trim, year, and mileage. If every filter combination generates a new crawlable URL, bots waste their crawl budget on thousands of near-duplicate pages instead of indexing core vehicle listings. Blocking low-value filter parameters in <code>robots.txt</code> or pointing them to a canonical URL solves that bottleneck.</p>
+        <p>A practical example of technical SEO comes from managing used car dealership inventory feeds. Inventory turns over daily, and every vehicle has its own Vehicle Detail Page (VDP). When a car sells and its VDP is deleted without a plan, leaving a 404 error wastes link equity and sends shoppers to a dead page. Setting up an automated 301 redirect to the matching make or model inventory page keeps buyers browsing and preserves page authority. On top of that, dealership search pages often allow buyers to filter by color, trim, year, and mileage. If every filter combination generates a new crawlable URL, bots waste their crawl budget on thousands of near-duplicate pages instead of indexing core vehicle listings (Google Search Central, 2026b). Blocking low-value filter parameters in <code>robots.txt</code> or pointing them to a canonical URL solves that bottleneck.</p>
     </main>
 
     <!-- class project footer -->
