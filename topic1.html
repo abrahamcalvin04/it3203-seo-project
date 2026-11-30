@@ -9,37 +9,72 @@
 <body>
 
     <nav class="top-nav">
-        <a href="index.html">Home</a> | 
-        <a href="topic1.html">Technical SEO</a> | 
-        <a href="topic2.html">Semantic SEO</a> | 
-        <a href="concepts.html">Key Concepts</a> | 
-        <a href="quiz.html">Assessment Quiz</a> |
-        <a href="references.html">References</a> | 
+        <a href="index.html">Home</a>
+        <a href="topic1.html">Technical SEO</a>
+        <a href="topic2.html">Semantic SEO</a>
+        <a href="concepts.html">Key Concepts</a>
+        <a href="quiz.html">Assessment Quiz</a>
+        <a href="references.html">References</a>
         <a href="about.html">About</a>
     </nav>
 
     <main class="page-container">
         <h1>Technical SEO</h1>
-        <p>Technical SEO focuses on optimizing server, configuration, front-end code delivery and site architecture so search engine crawlers can efficiently parse, render and index web assets.</p>
+        <p>Technical SEO focuses on optimizing server configuration, front-end code delivery, and site architecture so search engine crawlers can efficiently parse, render, and index web assets.</p>
 
         <h2>Search Engine Pipeline</h2>
-        <p>Webpages must navigate four technical stages, such as discovery, crawling, rendering, and analysis before webpages can be ranked.</p>
+        <p>Webpages must navigate four technical stages—discovery, crawling, rendering, and analysis—before they can be ranked in search results.</p>
         <ul>
-            <li><strong>Discovery:</strong> Discovery includes crawlers, discovering URL through sitemaps, hyperlinks, and API submissions.</li>
-            <li><strong>Crawling:</strong> Crawling occurs when a crawler reads the domain route, and decides whether to allow or disallow the rules, a page can be prevented from appearing in results.</li>
-            <li><strong>Rendering:</strong> If path rules are disallowed, modern single page applications that are built on view, angular or reactor often use client side rendering delivering a bare HTML shell and require a browser to execute JavaScript bundles. Server-side rendering HTML content is completely delivered upon initial HTTP request.</li>
-            <li><strong>Analysis:</strong> Inspecting server access logs allowing analysts to monitor board behavior and resolve status code issues. Code issues are often identified as successful client, error, server, error, or in need of redirection.</li>
+            <li><strong>Discovery:</strong> Search bots discover new or updated URLs through XML sitemaps, internal and external hyperlinks, and indexing API submissions.</li>
+            <li><strong>Crawling:</strong> Crawlers read the domain's <code>robots.txt</code> rules and decide which paths are allowed or disallowed before fetching HTML files.</li>
+            <li><strong>Rendering:</strong> Modern single-page applications built on Vue, Angular, or React often use client-side rendering, delivering a bare HTML shell that requires a headless browser to execute JavaScript bundles. With server-side rendering (SSR), full HTML content is delivered upon the initial HTTP request.</li>
+            <li><strong>Analysis:</strong> Inspecting server access logs allows analysts to monitor bot behavior and resolve HTTP status code issues, such as client errors, server errors, or redirect loops.</li>
         </ul>
 
-        <h2>Optimization</h2>
-        <p>Search engines quantify front and technical performance through web vitals, reducing time to first byte as possible, via content, delivery networks and servers side cashing which allows media to be compressed and prioritizes certain assets. CLS can be optimized by declaring width and height dimensions on images and dynamic banners. INP is optimized by minimizing main thread blocking via splitting of JavaScript task, offloading complex calculations and deferring non-essential tracking scripts.</p>
+        <h2>HTTP Status Codes and Crawler Impact</h2>
+        <div class="table-wrap">
+            <table class="info-table">
+                <thead>
+                    <tr>
+                        <th>Status Code</th>
+                        <th>Meaning</th>
+                        <th>SEO &amp; Crawler Behavior</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>200 OK</td>
+                        <td>Successful request</td>
+                        <td>Page content is parsed and queued for indexing</td>
+                    </tr>
+                    <tr>
+                        <td>301 Moved Permanently</td>
+                        <td>Permanent URL redirect</td>
+                        <td>Transfers ranking signals to the destination URL</td>
+                    </tr>
+                    <tr>
+                        <td>404 Not Found</td>
+                        <td>Resource does not exist</td>
+                        <td>Drops page from the index after repeated crawls</td>
+                    </tr>
+                    <tr>
+                        <td>503 Service Unavailable</td>
+                        <td>Temporary server overload</td>
+                        <td>Tells bots to retry later without removing rankings</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
 
-        <h2>Real World Example</h2>
-        <p>A real world example for technical SEO occurs in the automotive space if inventory moves quickly with a complex search results page for example if a specific vehicle sells and its vehicle detail page is removed a 404 error waste space. Implementing an automated redirect, error, or redirection occurs to keep buyers on the website. Also every filter on the website creates a unique URL if that was not the case crawl budget would be exhausted. Low value filters could be blocked or consolidated to ensure that high value pages are visited more often.</p>
+        <h2>Front-End Performance Optimization</h2>
+        <p>Search engines quantify front-end technical performance through Core Web Vitals. Reducing Time to First Byte (TTFB) via content delivery networks (CDNs) and server-side caching ensures assets load quickly. Cumulative Layout Shift (CLS) is optimized by declaring explicit width and height dimensions on images and dynamic banners, while Interaction to Next Paint (INP) is improved by splitting JavaScript tasks, offloading complex calculations, and deferring non-essential tracking scripts.</p>
+
+        <h2>Real-World Example</h2>
+        <p>A common real-world example of technical SEO occurs in the automotive space, where dealership inventory changes daily across complex search results pages. When a specific vehicle sells and its vehicle detail page (VDP) is removed, leaving a dead 404 error wastes link equity and frustrates shoppers. Implementing an automated 301 redirect to a similar model or category page keeps buyers on the website. Additionally, if every search filter (color, trim, mileage) creates a unique crawlable URL, the domain's crawl budget would be exhausted. Low-value filter URLs should be blocked via <code>robots.txt</code> or consolidated with canonical tags so high-value inventory pages are visited more often.</p>
     </main>
 
     <footer>
-        <p>This is a class project. Visit the <a href="https://ksuweb.github.io/IT3203/">IT 3203 class website</a>.</p>
+        <p>This is a class project. Visit the <a href="https://ksuweb.github.io/IT3203/" target="_blank" rel="noopener noreferrer">IT 3203 class website</a>.</p>
     </footer>
 
 </body>
