@@ -3,28 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Semantic SEO</title>
+    <meta name="description" content="Semantic SEO research covering user search intent, HTML5 document hierarchy, topic clusters, and JSON-LD Schema.org structured data.">
+    <link rel="canonical" href="https://abrahamcalvin04.github.io/it3203-seo-project/topic2.html">
+    <title>Semantic SEO | SEO Architecture Research</title>
+    <!-- linking the shared external stylesheet -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- json-ld structured data example applied to this research page -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Semantic SEO and Structured Data Architecture",
+      "author": {
+        "@type": "Person",
+        "name": "Calvin Abraham"
+      },
+      "about": "Semantic HTML5 hierarchy, search intent classification, and JSON-LD schema markup"
+    }
+    </script>
 </head>
 <body>
 
+    <!-- main site navigation with active class on current page -->
     <nav class="top-nav">
         <a href="index.html">Home</a>
         <a href="topic1.html">Technical SEO</a>
-        <a href="topic2.html">Semantic SEO</a>
+        <a href="topic2.html" class="active">Semantic SEO</a>
         <a href="concepts.html">Key Concepts</a>
         <a href="quiz.html">Assessment Quiz</a>
         <a href="references.html">References</a>
         <a href="about.html">About</a>
     </nav>
 
+    <!-- main centered content container -->
     <main class="page-container">
         <h1>Semantic SEO</h1>
-        <p>While technical SEO guarantees that search engines can access and render a site, semantic SEO ensures that document structure, topical depth, and entity definitions align with user intent and machine-learning ranking models.</p>
+        <p>Technical SEO makes sure search engines can reach and render a site. Semantic SEO makes sure the document structure, topical depth, and entity definitions match user search intent and ranking models.</p>
 
         <h2>Search Intent Classification</h2>
-        <p>Search algorithms classify user queries into four primary intent categories—informational, navigational, transactional, or investigational—so candidate webpages can be scored against what the searcher actually wants to accomplish.</p>
+        <p>Search algorithms classify user queries into four intent categories: informational, navigational, transactional, and investigational. Grouping queries this way allows candidate webpages to be scored against what the searcher actually wants to do.</p>
         
+        <!-- responsive table wrapper for intent categories -->
         <div class="table-wrap">
             <table class="info-table">
                 <thead>
@@ -44,24 +64,32 @@
                     </tr>
                     <tr>
                         <td>Transactional</td>
-                        <td>User wants to complete a purchase or conversion.</td>
+                        <td>User wants to complete a purchase.</td>
                     </tr>
                     <tr>
                         <td>Investigational</td>
-                        <td>User wants to compare options before making a decision.</td>
+                        <td>User wants to compare options before buying.</td>
                     </tr>
                 </tbody>
             </table>
         </div>
 
-        <h2>Document Hierarchy and On-Page Signals</h2>
-        <p>Search engine parsers analyze semantic HTML5 tags to weigh the relevance and hierarchy of page content. The title tag remains one of the strongest individual on-page signals, where key terms are typically front-loaded, while the meta description acts as the organic summary snippet in search results that influences click-through rate. Document hierarchy is defined by logical heading outlines (<code>&lt;h1&gt;</code> through <code>&lt;h3&gt;</code>) paired with clean, static, lowercase URLs separated by hyphens.</p>
+        <h2>Document Hierarchy</h2>
+        <p>Search engine parsers analyze semantic HTML5 tags (such as <code>&lt;main&gt;</code>, <code>&lt;nav&gt;</code>, and <code>&lt;article&gt;</code>) to weigh the importance of different sections on a page. The <code>&lt;title&gt;</code> tag is one of the strongest individual on-page signals, where main keywords are usually front-loaded, while the meta description provides the organic summary snippet in search results that drives click-through rate. Clear heading levels (<code>&lt;h1&gt;</code> down to <code>&lt;h3&gt;</code>) and clean, lowercase, hyphen-separated URLs help parsers map out how subtopics relate to the main topic.</p>
 
         <h2>Topical Clusters and Structured Data</h2>
-        <p>Topical authority is built using pillar pages, bidirectional internal linking, and cluster pages. Pillar pages serve as focused, high-level guides covering a broad domain, while cluster pages target specific subtopics and link back to the central pillar page using descriptive anchor text.</p>
-        <p>To eliminate natural language ambiguity for search engine parsers, developers inject JSON-LD structured data scripts into the HTML <code>&lt;head&gt;</code>. For example, in the automotive industry, implementing a Schema.org <code>Car</code> or <code>Vehicle</code> markup turns an unstructured listing page into explicit attributes (make, model, year, mileage, and price) that search engines can parse directly into rich SERP results.</p>
+        <p>Topical authority is built using pillar pages, bidirectional internal linking, and cluster pages. Pillar pages are broad, high-level guides covering a core subject, while cluster pages focus on specific subtopics and link back to the central pillar page using descriptive anchor text.</p>
+
+        <!-- local diagram illustrating pillar and cluster links -->
+        <figure class="figure-box">
+            <img src="images/clusters-diagram.svg" width="760" height="240" alt="Diagram showing a central pillar page linked bidirectionally with three cluster subpages" class="content-img">
+            <figcaption>Figure 3: Pillar-and-cluster internal linking architecture using an automotive example.</figcaption>
+        </figure>
+
+        <p>To eliminate natural language ambiguity, developers inject JSON-LD structured data scripts into the HTML <code>&lt;head&gt;</code> (Schema.org, 2026). For example, in the automotive industry, implementing a Schema.org <code>Car</code> or <code>Vehicle</code> markup turns unstructured text on a listing page into explicit attributes (make, model, year, mileage, and price) that search engines can parse directly into rich results.</p>
     </main>
 
+    <!-- class project footer -->
     <footer>
         <p>This is a class project. Visit the <a href="https://ksuweb.github.io/IT3203/" target="_blank" rel="noopener noreferrer">IT 3203 class website</a>.</p>
     </footer>
