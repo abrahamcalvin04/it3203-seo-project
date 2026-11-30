@@ -28,7 +28,7 @@
         <p>Technical SEO focuses on server configuration, front-end code delivery, and site architecture so search engine crawlers can efficiently parse, render, and index web assets without hitting dead ends or duplicate traps.</p>
 
         <h2>Search Engine Pipeline</h2>
-        <p>Before a webpage can ever rank for a search query, it passes through four technical stages: discovery, crawling, rendering, and indexing (Google Search Central, 2026a).</p>
+        <p>Before a webpage can ever rank for a search query, it moves through a technical workflow that can be broken into four stages—discovery, crawling, rendering, and indexing—adapted from Google's crawling, indexing, and serving documentation (Google Search Central, 2026a).</p>
 
         <!-- local pipeline diagram with explicit width and height -->
         <figure class="figure-box">
@@ -83,8 +83,8 @@
         <h2>Front-End Performance Optimization</h2>
         <p>Search engines measure real-world page experience through Core Web Vitals, which consist of three specific metrics: Largest Contentful Paint (LCP), Interaction to Next Paint (INP), and Cumulative Layout Shift (CLS) (Web.dev, 2025). Separately, reducing Time to First Byte (TTFB) through content delivery networks (CDNs) and server-side caching speeds up initial server responses so LCP assets load faster. CLS is fixed by declaring explicit <code>width</code> and <code>height</code> attributes on images and banners so the layout does not jump while loading. INP is improved by splitting heavy JavaScript tasks, offloading complex calculations, and deferring non-essential tracking scripts so the main thread stays responsive.</p>
 
-        <h2>Real-World Automotive Example</h2>
-        <p>A practical example of technical SEO comes from managing used car dealership inventory feeds. Inventory turns over daily, and every vehicle has its own Vehicle Detail Page (VDP). When a car sells and its VDP is deleted without a plan, leaving a 404 error wastes link equity and sends shoppers to a dead page. Setting up an automated 301 redirect to the matching make or model inventory page keeps buyers browsing and preserves page authority. On top of that, dealership search pages often allow buyers to filter by color, trim, year, and mileage. If every filter combination generates a new crawlable URL, bots waste their crawl budget on thousands of near-duplicate pages instead of indexing core vehicle listings (Google Search Central, 2026b). Blocking low-value filter parameters in <code>robots.txt</code> or pointing them to a canonical URL solves that bottleneck.</p>
+       <h2>Real-World Automotive Example</h2>
+        <p>A practical example of technical SEO comes from managing used car dealership inventory feeds. Inventory turns over daily, and every vehicle has its own Vehicle Detail Page (VDP). When a car sells and its VDP is deleted without a plan, leaving a 404 error wastes link equity and sends shoppers to a dead page. Setting up an automated 301 redirect to the matching make or model inventory page keeps buyers browsing and preserves page authority. While crawl budget is primarily a concern for massive sites with hundreds of thousands of URLs (Google Search Central, 2026b), a dealership site with multi-filter search pages illustrates the same problem on a smaller scale: if every combination of color, trim, year, and mileage generates a new crawlable URL, bots waste requests on near-duplicate pages instead of core vehicle listings. Blocking low-value filter parameters in <code>robots.txt</code> or pointing them to a canonical URL solves that bottleneck.</p>
     </main>
 
     <!-- class project footer -->
