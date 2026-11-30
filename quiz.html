@@ -39,14 +39,14 @@
             <fieldset>
                 <legend><strong>Question 1 (Fill in the blank)</strong></legend>
                 <p>According to the homepage key terms, what does the acronym SERP stand for?</p>
-                <input type="text" id="q1" name="q1" placeholder="Your answer here" class="quiz-text-input">
+                <input type="text" id="q1" name="q1" aria-label="Question 1 answer: what SERP stands for" placeholder="Your answer here" class="quiz-text-input">
             </fieldset>
 
             <!-- Question 2: Fill in the blank -->
             <fieldset>
                 <legend><strong>Question 2 (Fill in the blank)</strong></legend>
                 <p>According to the homepage key terms, what type of search listings are determined naturally by algorithmic relevance rather than paid advertising auctions?</p>
-                <input type="text" id="q2" name="q2" placeholder="Your answer here" class="quiz-text-input">
+                <input type="text" id="q2" name="q2" aria-label="Question 2 answer: type of unpaid search listings" placeholder="Your answer here" class="quiz-text-input">
             </fieldset>
 
             <!-- Question 3: Multiple Choice Radio -->
@@ -103,7 +103,7 @@
             <!-- Question 8: Multi-Selection Checkbox -->
             <fieldset>
                 <legend><strong>Question 8 (Select all that apply)</strong></legend>
-                <p>According to the Technical SEO Optimization section, which specific techniques are mentioned to improve front-end and technical performance?</p>
+                <p>According to the Front-End Performance Optimization section on the Technical SEO page, which specific techniques are mentioned to improve performance?</p>
                 <label class="option-label"><input type="checkbox" name="q8" value="dimensions"> Declaring width and height dimensions on images and dynamic banners to optimize CLS</label>
                 <label class="option-label"><input type="checkbox" name="q8" value="splitting"> Splitting JavaScript tasks and offloading complex calculations to optimize INP</label>
                 <label class="option-label"><input type="checkbox" name="q8" value="deferring"> Deferring non-essential tracking scripts</label>
@@ -127,7 +127,7 @@
                 <label class="option-label"><input type="checkbox" name="q10" value="json"> Developers inject JSON-LD structured data scripts into the HTML head</label>
                 <label class="option-label"><input type="checkbox" name="q10" value="unstructured"> A car schema turns an unstructured page into explicit attributes for search engines</label>
                 <label class="option-label"><input type="checkbox" name="q10" value="knowledge"> Feeds search engine knowledge graphs and unlocks enhanced visual SERP features</label>
-                <label class="option-label"><input type="checkbox" name="q10" value="keywords"> It replaces all visible HTML headings and body text on the page</label>
+                <label class="option-label"><input type="checkbox" name="q10" value="replaces_text"> It replaces all visible HTML headings and body text on the page</label>
             </fieldset>
 
             <!-- submit and reset form controls -->
@@ -137,8 +137,8 @@
             </div>
         </form>
 
-        <!-- graded output container (hidden until submitted) -->
-        <div id="results">
+        <!-- graded output container with aria-live for screen readers -->
+        <div id="results" aria-live="polite">
             <h2>Assessment Results</h2>
             <div id="summary"></div>
             <hr>
