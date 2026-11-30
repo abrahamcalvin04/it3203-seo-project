@@ -3,14 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Technical SEO</title>
+    <meta name="description" content="Technical SEO architecture covering discovery, crawling, rendering, indexing, Core Web Vitals, and automotive inventory URL management.">
+    <link rel="canonical" href="https://abrahamcalvin04.github.io/it3203-seo-project/topic1.html">
+    <title>Technical SEO | SEO Architecture Research</title>
+    <!-- linking the shared external stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- main site navigation with active class on current page -->
     <nav class="top-nav">
         <a href="index.html">Home</a>
-        <a href="topic1.html">Technical SEO</a>
+        <a href="topic1.html" class="active">Technical SEO</a>
         <a href="topic2.html">Semantic SEO</a>
         <a href="concepts.html">Key Concepts</a>
         <a href="quiz.html">Assessment Quiz</a>
@@ -18,61 +22,72 @@
         <a href="about.html">About</a>
     </nav>
 
+    <!-- main centered content container -->
     <main class="page-container">
         <h1>Technical SEO</h1>
-        <p>Technical SEO focuses on optimizing server configuration, front-end code delivery, and site architecture so search engine crawlers can efficiently parse, render, and index web assets.</p>
+        <p>Technical SEO focuses on server configuration, front-end code delivery, and site architecture so search engine crawlers can efficiently parse, render, and index web assets without hitting dead ends or duplicate traps.</p>
 
         <h2>Search Engine Pipeline</h2>
-        <p>Webpages must navigate four technical stages—discovery, crawling, rendering, and analysis—before they can be ranked in search results.</p>
+        <p>Before a webpage can ever rank for a search query, it has to pass through four technical stages: discovery, crawling, rendering, and indexing (Google Search Central, 2026).</p>
+
+        <!-- local pipeline diagram with explicit width and height -->
+        <figure class="figure-box">
+            <img src="images/pipeline-diagram.svg" width="760" height="250" alt="Diagram showing the four technical stages: discovery, crawling, rendering, and indexing" class="content-img">
+            <figcaption>Figure 2: Four-stage technical pipeline before a page enters ranking algorithms.</figcaption>
+        </figure>
+
+        <!-- ordered steps of the indexing pipeline -->
         <ul>
-            <li><strong>Discovery:</strong> Search bots discover new or updated URLs through XML sitemaps, internal and external hyperlinks, and indexing API submissions.</li>
-            <li><strong>Crawling:</strong> Crawlers read the domain's <code>robots.txt</code> rules and decide which paths are allowed or disallowed before fetching HTML files.</li>
-            <li><strong>Rendering:</strong> Modern single-page applications built on Vue, Angular, or React often use client-side rendering, delivering a bare HTML shell that requires a headless browser to execute JavaScript bundles. With server-side rendering (SSR), full HTML content is delivered upon the initial HTTP request.</li>
-            <li><strong>Analysis:</strong> Inspecting server access logs allows analysts to monitor bot behavior and resolve HTTP status code issues, such as client errors, server errors, or redirect loops.</li>
+            <li><strong>Discovery:</strong> Crawlers find new or updated URLs through XML sitemaps, internal and external hyperlinks, and indexing API submissions.</li>
+            <li><strong>Crawling:</strong> Crawlers read the domain's <code>robots.txt</code> file to check which paths are allowed or disallowed, then fetch the page over HTTP/HTTPS. After crawling, site owners can also review server access logs to monitor bot behavior and catch broken status codes.</li>
+            <li><strong>Rendering:</strong> Single-page applications built with frameworks like Vue, Angular, or React often rely on client-side rendering, sending a bare HTML shell that requires a headless browser to run JavaScript bundles. With server-side rendering (SSR), complete HTML content is delivered on the initial HTTP response.</li>
+            <li><strong>Indexing:</strong> The search engine parses text, headings, and canonical tags, strips out duplicate URLs, and stores the page tokens inside its searchable index database.</li>
         </ul>
 
-        <h2>HTTP Status Codes and Crawler Impact</h2>
+        <!-- responsive table wrapper for narrow viewports -->
+        <h2>Common HTTP Status Codes</h2>
         <div class="table-wrap">
             <table class="info-table">
                 <thead>
                     <tr>
-                        <th>Status Code</th>
-                        <th>Meaning</th>
-                        <th>SEO &amp; Crawler Behavior</th>
+                        <th>HTTP Code</th>
+                        <th>Server Response</th>
+                        <th>How Search Crawlers Handle It</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
                         <td>200 OK</td>
-                        <td>Successful request</td>
-                        <td>Page content is parsed and queued for indexing</td>
+                        <td>Page loaded normally</td>
+                        <td>Passes content to rendering and indexing queues</td>
                     </tr>
                     <tr>
                         <td>301 Moved Permanently</td>
-                        <td>Permanent URL redirect</td>
-                        <td>Transfers ranking signals to the destination URL</td>
+                        <td>Permanent redirect</td>
+                        <td>Follows the new URL and transfers link equity</td>
                     </tr>
                     <tr>
                         <td>404 Not Found</td>
-                        <td>Resource does not exist</td>
-                        <td>Drops page from the index after repeated crawls</td>
+                        <td>Missing or deleted page</td>
+                        <td>Drops the URL from the index after repeated checks</td>
                     </tr>
                     <tr>
                         <td>503 Service Unavailable</td>
                         <td>Temporary server overload</td>
-                        <td>Tells bots to retry later without removing rankings</td>
+                        <td>Pauses crawling and retries later without dropping rankings</td>
                     </tr>
                 </tbody>
             </table>
         </div>
 
         <h2>Front-End Performance Optimization</h2>
-        <p>Search engines quantify front-end technical performance through Core Web Vitals. Reducing Time to First Byte (TTFB) via content delivery networks (CDNs) and server-side caching ensures assets load quickly. Cumulative Layout Shift (CLS) is optimized by declaring explicit width and height dimensions on images and dynamic banners, while Interaction to Next Paint (INP) is improved by splitting JavaScript tasks, offloading complex calculations, and deferring non-essential tracking scripts.</p>
+        <p>Search engines measure real-world page experience through Core Web Vitals, which consist of three specific metrics: Largest Contentful Paint (LCP), Interaction to Next Paint (INP), and Cumulative Layout Shift (CLS) (Web.dev, 2025). Separately, reducing Time to First Byte (TTFB) through content delivery networks (CDNs) and server-side caching speeds up initial server responses so LCP assets load faster. CLS is fixed by declaring explicit <code>width</code> and <code>height</code> attributes on images and banners so the layout does not jump while loading. INP is improved by splitting heavy JavaScript tasks, offloading complex calculations, and deferring non-essential tracking scripts so the main thread stays responsive.</p>
 
-        <h2>Real-World Example</h2>
-        <p>A common real-world example of technical SEO occurs in the automotive space, where dealership inventory changes daily across complex search results pages. When a specific vehicle sells and its vehicle detail page (VDP) is removed, leaving a dead 404 error wastes link equity and frustrates shoppers. Implementing an automated 301 redirect to a similar model or category page keeps buyers on the website. Additionally, if every search filter (color, trim, mileage) creates a unique crawlable URL, the domain's crawl budget would be exhausted. Low-value filter URLs should be blocked via <code>robots.txt</code> or consolidated with canonical tags so high-value inventory pages are visited more often.</p>
+        <h2>Real-World Automotive Example</h2>
+        <p>A practical example of technical SEO comes from managing used car dealership inventory feeds. Inventory turns over daily, and every vehicle has its own Vehicle Detail Page (VDP). When a car sells and its VDP is deleted without a plan, leaving a 404 error wastes link equity and sends shoppers to a dead page. Setting up an automated 301 redirect to the matching make/model inventory page keeps buyers browsing and preserves page authority. On top of that, dealership search pages often allow buyers to filter by color, trim, year, and mileage. If every filter combination generates a new crawlable URL, bots waste their crawl budget on thousands of near-duplicate pages instead of indexing core vehicle listings. Blocking low-value filter parameters in <code>robots.txt</code> or pointing them to a canonical URL solves that bottleneck.</p>
     </main>
 
+    <!-- class project footer -->
     <footer>
         <p>This is a class project. Visit the <a href="https://ksuweb.github.io/IT3203/" target="_blank" rel="noopener noreferrer">IT 3203 class website</a>.</p>
     </footer>
