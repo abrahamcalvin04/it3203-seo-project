@@ -9,59 +9,59 @@
 <body>
 
     <nav class="top-nav">
-        <a href="index.html">Home</a> | 
-        <a href="topic1.html">Technical SEO</a> | 
-        <a href="topic2.html">Semantic SEO</a> | 
-        <a href="concepts.html">Key Concepts</a> | 
-        <a href="quiz.html">Assessment Quiz</a> |
-        <a href="references.html">References</a> | 
+        <a href="index.html">Home</a>
+        <a href="topic1.html">Technical SEO</a>
+        <a href="topic2.html">Semantic SEO</a>
+        <a href="concepts.html">Key Concepts</a>
+        <a href="quiz.html">Assessment Quiz</a>
+        <a href="references.html">References</a>
         <a href="about.html">About</a>
     </nav>
 
     <main class="page-container">
         <h1>Key Concepts</h1>
+        <p>Below are the core architectural and algorithmic concepts that govern how search engines crawl, evaluate, and rank webpages.</p>
         
-        <!-- using css grid for these boxes -->
         <div class="grid-container">
             <div class="concept-box">
                 <h3>Crawl Budget</h3>
-                <p>The crawl budget is a finite number of URLs a search engine bot crawls on a domain with a specific timeframe, modern search engine processes pages in two sections. The first section is parsing HTML text and links. The second is queuing the page to execute client side JavaScript and construct a final document object model or DOM.</p>
+                <p>Crawl budget is the finite number of URLs a search engine bot crawls on a domain within a specific timeframe. Modern search engines process pages in two waves: first parsing raw HTML text and links, and second queuing the page to execute client-side JavaScript and construct the final Document Object Model (DOM).</p>
             </div>
 
             <div class="concept-box">
                 <h3>Core Web Vitals</h3>
-                <p>Core web vitals is a standardized set of user experience metrics to serve the official search ranking largest contentful paint measures loading speed by timing how long it takes for largest image to render. Interaction to next paint is responsible for assessing responsiveness by measuring input latency during a session. Cumulative layout shift, quantifies stability by calculating shift score of unexpected DOM movements.</p>
+                <p>Core Web Vitals is a standardized set of user experience metrics used in search ranking. Largest Contentful Paint (LCP) measures loading speed by timing how long the largest visible element takes to render. Interaction to Next Paint (INP) assesses responsiveness by measuring input latency during a session, and Cumulative Layout Shift (CLS) quantifies visual stability by calculating unexpected DOM movements.</p>
             </div>
 
             <div class="concept-box">
                 <h3>Canonicalization</h3>
-                <p>Contact management systems and e-commerce platforms generate multiple URLs that display identical or near identical content due to URL parameters. Canonicalization uses the tag in HTML head to declare which URL is the master version.</p>
+                <p>Content management systems and e-commerce platforms frequently generate multiple URLs that display identical or near-identical content due to tracking or sorting parameters. Canonicalization uses the <code>rel="canonical"</code> tag in the HTML <code>&lt;head&gt;</code> to declare which URL is the authoritative master version.</p>
             </div>
 
             <div class="concept-box">
                 <h3>Semantic Search</h3>
-                <p>Rather than relying on exact keyword string matching, modern search engines transform queries and documents into high dimensional vectors using natural language processing models. This enables algorithms to calculate similarity between users' intent and documents' meaning.</p>
+                <p>Rather than relying solely on exact keyword string matching, modern search engines transform queries and documents into high-dimensional vectors using natural language processing models. This enables algorithms to calculate semantic similarity between user intent and document meaning.</p>
             </div>
 
             <div class="concept-box">
                 <h3>Structured Data</h3>
-                <p>Structured data is standardized machine readable meta data embedded into webpages HTML is commonly formatted in JSON developers defined page entities attributes and relationships, feeding the search engine knowledge graphs and unlocking enhanced visual SERP features.</p>
+                <p>Structured data is standardized, machine-readable metadata embedded into a webpage's HTML, most commonly formatted in JSON-LD. Developers define page entities, attributes, and relationships, feeding search engine knowledge graphs and unlocking enhanced visual SERP features.</p>
             </div>
 
             <div class="concept-box">
-                <h3>Human Evaluators</h3>
-                <p>Human evaluators assess whether the web content, demonstrates experience expertise, authoritativeness, and trustworthiness. The human evaluations, calibrate machine, learning ranking systems for sectors such as finance data and healthcare.</p>
+                <h3>Human Evaluators (E-E-A-T)</h3>
+                <p>Human quality raters assess whether web content demonstrates Experience, Expertise, Authoritativeness, and Trustworthiness (E-E-A-T). While raters do not directly alter individual rankings, their evaluations calibrate machine-learning ranking systems, especially for sensitive sectors such as finance and healthcare.</p>
             </div>
 
             <div class="concept-box">
-                <h3>Page Rank</h3>
-                <p>Page rank models, the web as a directed mathematical graph viewing, webpages as notes and hyperlinks as edges, internal linking dictates, how crawlers and authority flow from landing pages to sub pages, contacts grouped into topic clusters, minimizing, click depth and eliminating unreachable pages.</p>
+                <h3>PageRank</h3>
+                <p>PageRank models the web as a directed mathematical graph, viewing webpages as nodes and hyperlinks as edges. Internal linking dictates how crawlers and link authority flow from main landing pages to deeper subpages, keeping content grouped into topic clusters, minimizing click depth, and eliminating unreachable orphan pages.</p>
             </div>
         </div>
     </main>
 
     <footer>
-        <p>This is a class project. Visit the <a href="https://ksuweb.github.io/IT3203/">IT 3203 class website</a>.</p>
+        <p>This is a class project. Visit the <a href="https://ksuweb.github.io/IT3203/" target="_blank" rel="noopener noreferrer">IT 3203 class website</a>.</p>
     </footer>
 
 </body>
