@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" role="img" aria-label="Four technical stages of the search engine indexing pipeline">
+  <rect width="760" height="250" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+  <text x="380" y="32" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2c3e50" text-anchor="middle">Four Technical Stages Before Ranking</text>
+
+  <rect x="25" y="55" width="155" height="135" rx="6" fill="#ffffff" stroke="#2c3e50" stroke-width="2" />
+  <rect x="25" y="55" width="155" height="32" rx="4" fill="#2c3e50" />
+  <text x="102" y="76" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">1. Discovery</text>
+  <text x="102" y="112" font-family="Arial, sans-serif" font-size="12" fill="#222" text-anchor="middle">XML Sitemaps</text>
+  <text x="102" y="134" font-family="Arial, sans-serif" font-size="12" fill="#222" text-anchor="middle">Internal Links</text>
+  <text x="102" y="156" font-family="Arial, sans-serif" font-size="12" fill="#222" text-anchor="middle">Indexing APIs</text>
+
+  <line x1="180" y1="122" x2="205" y2="122" stroke="#b85600" stroke-width="3" />
+  <polygon points="205,116 216,122 205,128" fill="#b85600" />
+
+  <rect x="218" y="55" width="155" height="135" rx="6" fill="#ffffff" stroke="#2c3e50" stroke-width="2" />
+  <rect x="218" y="55" width="155" height="32" rx="4" fill="#2c3e50" />
+  <text x="295" y="76" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">2. Crawling</text>
+  <text x="295" y="112" font-family="Arial, sans-serif" font-size="12" fill="#222" text-anchor="middle">Check robots.txt</text>
+  <text x="295" y="134" font-family="Arial, sans-serif" font-size="12" fill="#222" text-anchor="middle">HTTP GET Request</text>
+  <text x="295" y="156" font-family="Arial, sans-serif" font-size="12" fill="#222" text-anchor="middle">Status Codes (200/301)</text>
+
+  <line x1="373" y1="122" x2="398" y2="122" stroke="#b85600" stroke-width="3" />
+  <polygon points="398,116 409,122 398,128" fill="#b85600" />
+
+  <rect x="411" y="55" width="155" height="135" rx="6" fill="#ffffff" stroke="#2c3e50" stroke-width="2" />
+  <rect x="411" y="55" width="155" height="32" rx="4" fill="#2c3e50" />
+  <text x="488" y="76" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">3. Rendering</text>
+  <text x="488" y="112" font-family="Arial, sans-serif" font-size="12" fill="#222" text-anchor="middle">Wave 1: Raw HTML</text>
+  <text x="488" y="134" font-family="Arial, sans-serif" font-size="12" fill="#222" text-anchor="middle">Wave 2: Run JS</text>
+  <text x="488" y="156" font-family="Arial, sans-serif" font-size="12" fill="#222" text-anchor="middle">Build Final DOM</text>
+
+  <line x1="566" y1="122" x2="591" y2="122" stroke="#b85600" stroke-width="3" />
+  <polygon points="591,116 602,122 591,128" fill="#b85600" />
+
+  <rect x="604" y="55" width="131" height="135" rx="6" fill="#ffffff" stroke="#b85600" stroke-width="2" />
+  <rect x="604" y="55" width="131" height="32" rx="4" fill="#b85600" />
+  <text x="669" y="76" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">4. Indexing</text>
+  <text x="669" y="112" font-family="Arial, sans-serif" font-size="12" fill="#222" text-anchor="middle">Canonical Check</text>
+  <text x="669" y="134" font-family="Arial, sans-serif" font-size="12" fill="#222" text-anchor="middle">Tokenize Text</text>
+  <text x="669" y="156" font-family="Arial, sans-serif" font-size="12" fill="#222" text-anchor="middle">Store in Index</text>
+
+  <text x="380" y="225" font-family="Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Adapted from Google Search Central crawling and indexing documentation (Calvin Abraham)</text>
+</svg>
